@@ -1,0 +1,71 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# Model / large binary files
+# =========================
+model/*.keras
+model/*.h5
+model/*.pb
+model/*.tflite
+*.task
+
+# =========================
+# Dataset (usually too large for git)
+# =========================
+dataset/
+
+# =========================
+# Runtime-generated content
+# =========================
+screenshots/
+*.png
+!notebook/**/*.png
+
+# =========================
+# Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# Speech output files
+# =========================
+*.mp3
+*.wav
+
+# =========================
+# Editor / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs / env vars
+# =========================
+*.log
+.env

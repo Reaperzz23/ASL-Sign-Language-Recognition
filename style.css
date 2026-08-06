@@ -1,0 +1,339 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"]{
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.stApp{
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #111827
+    );
+
+    color: white;
+
+}
+
+
+/* ===========================
+   HIDE STREAMLIT
+=========================== */
+
+#MainMenu{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+
+/* ===========================
+   TITLES
+=========================== */
+
+h1,h2,h3,h4,h5{
+
+    color:white;
+    font-weight:600;
+
+}
+
+
+/* ===========================
+   GLASS CARD
+=========================== */
+
+.glass{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+}
+
+
+/* ===========================
+   METRICS
+=========================== */
+
+div[data-testid="metric-container"]{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:18px;
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:0 8px 25px rgba(0,0,0,.30);
+
+}
+
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.stButton>button{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:14px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:linear-gradient(
+        90deg,
+        #2563eb,
+        #7c3aed
+    );
+
+    transition:.3s;
+
+}
+
+
+.stButton>button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 0 18px rgba(59,130,246,.7);
+
+}
+
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#111827;
+
+    border-right:1px solid rgba(255,255,255,.08);
+
+}
+
+
+/* ===========================
+   INPUT BOXES
+=========================== */
+
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div,
+.stNumberInput input{
+
+    border-radius:12px !important;
+
+}
+
+
+/* ===========================
+   PROGRESS BAR
+=========================== */
+
+.stProgress > div > div > div{
+
+    background:linear-gradient(
+        90deg,
+        #22c55e,
+        #4ade80
+    );
+
+}
+
+
+/* ===========================
+   CAMERA IMAGE
+=========================== */
+
+img{
+
+    border-radius:20px;
+
+    border:2px solid rgba(255,255,255,.10);
+
+}
+
+
+/* ===========================
+   DATAFRAME
+=========================== */
+
+div[data-testid="stDataFrame"]{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+
+/* ===========================
+   CHARTS
+=========================== */
+
+canvas{
+
+    border-radius:20px;
+
+}
+
+
+/* ===========================
+   SUCCESS MESSAGE
+=========================== */
+
+.stAlert{
+
+    border-radius:15px;
+
+}
+
+
+/* ===========================
+   RADIO BUTTONS
+=========================== */
+
+.stRadio{
+
+    background:rgba(255,255,255,.05);
+
+    padding:10px;
+
+    border-radius:15px;
+
+}
+
+
+/* ===========================
+   SLIDER
+=========================== */
+
+.stSlider{
+
+    padding-top:10px;
+
+}
+
+
+/* ===========================
+   CUSTOM TITLE
+=========================== */
+
+.title{
+
+    text-align:center;
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+
+.subtitle{
+
+    text-align:center;
+
+    color:#d1d5db;
+
+    margin-bottom:25px;
+
+}
+
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer{
+
+    text-align:center;
+
+    color:#9ca3af;
+
+    padding:20px;
+
+}
+
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+.block-container{
+
+    animation:fade .5s ease;
+
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .title{
+
+        font-size:28px;
+
+    }
+
+}

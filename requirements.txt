@@ -1,0 +1,10 @@
+streamlit
+streamlit-webrtc
+opencv-python
+tensorflow
+mediapipe
+numpy
+pandas
+deep-translator
+pyttsx3
+av
